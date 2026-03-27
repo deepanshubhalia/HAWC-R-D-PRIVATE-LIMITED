@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+.env.local
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.env.example
+writable/
